@@ -173,7 +173,7 @@ Through this project, I practiced:
 
 **Aakash Kumar Singh**
 
-GitHub: [Your GitHub Profile](https://github.com/AAAKAAAS)
+GitHub: [AAAKAAAS](https://github.com/AAAKAAAS)
 
 ---
 
